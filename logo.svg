@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Google Drive">
+  <rect width="128" height="128" rx="24" fill="#ffffff"/>
+  <path d="M49 18h30l31 54H80L49 18z" fill="#0F9D58"/>
+  <path d="M18 72l31-54 16 27-31 54H18z" fill="#4285F4"/>
+  <path d="M34 99h62l14-27H49L34 99z" fill="#F4B400"/>
+  <path d="M49 18l31 54H49L34 45l15-27z" fill="#34A853" opacity="0.9"/>
+</svg>

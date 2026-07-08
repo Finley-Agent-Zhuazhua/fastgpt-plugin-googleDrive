@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+*.pkg
+*.tgz
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+secrets.json
+service-account*.json
